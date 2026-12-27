@@ -15,7 +15,6 @@ jobs:
       - run: npx playwright install --with-deps chromium
       - run: npx playwright test
       - uses: actions/upload-artifact@v7
-        if: ${{ !cancelled() }}
         with:
           name: playwright-report
           path: playwright-report/
