@@ -5,5 +5,5 @@ export function getSubtotal(items) {
 }
 
 export function getTotal(items) {
-  return getSubtotal(items) + SHIPPING;
+  return getSubtotal(items);
 }
